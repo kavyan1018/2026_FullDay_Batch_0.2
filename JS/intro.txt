@@ -1,0 +1,77 @@
+JAVASCRIPT:
+    -> 
+
+
+Server Side 
+
+Client Side
+    -> browser
+
+
+HTML : Is a Static web page :-> it creates a web pages....
+
+CSS : It is used to style the web page and make it look good.
+
+
+JS : to manuplate the HTML page and make it dynamic.    
+    -> manuplate : modify, change, update, delete, add, etc. 
+
+        -> DOM : Document Object Model
+        -> BOM : Browser Object Model  
+
+
+------------------------------------------
+
+JS : Brendan Eich -> 1995
+
+
+
+js : Adds the Functionality & interactivity to the web page.
+
+        -> Website dev
+        -> from validation to animation
+        -> Game development
+        -> server side development
+        -> Real time chat application
+
+
+-------------------------------------------
+
+
+js -> Scripting language
+            -> automatically executed, to control application, and add dynamic functionality to the web page.
+
+
+    -> scripting language : executed line by line -> interpreted language
+
+    js ---> browser --> HTML , css , js
+
+
+        browser : chrome -> V8, 
+                  firefox -> Spider Monkey, 
+                  edge -> v8, chakra, 
+                  safari -> JS Core(Nitro), 
+                  opera -> V8
+
+
+        JS : Executes
+
+                1. JS source code is read by the browser
+                            |
+                2. JS Engine
+                            |
+                3. parsing -> AST (Abstract Syntax Tree)
+                            |
+                4. compilation -> bytecode
+                            |
+                5. execution & output -> machine code
+
+
+-------------------------------------------------------------------
+
+
+JS : apply -> 3 way 
+
+    external file -> link html page 
+    internal script -> script tag in html page
+    inline script -> directly in html tag
