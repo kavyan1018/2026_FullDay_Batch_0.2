@@ -75,3 +75,88 @@ JS : apply -> 3 way
     external file -> link html page 
     internal script -> script tag in html page
     inline script -> directly in html tag
+
+
+-----------------------------------------
+
+Keywords :
+    let : block scope
+    var : global scope
+    const : block scope
+
+socp : 
+            let a = 10;
+            let a = 20; // not valid
+            
+            a = 20 //  valid 
+
+    re-declaration : 
+
+
+        let : not
+        var : yes
+        const : not
+
+    re-assignment :
+
+        let : yes
+        var : yes
+        const : not
+
+
+operators :
+    operators are symbols that perform operations on operands...
+
+
+types of operators : 
+    1. Arithmetic operators
+            1. Addition (+)
+            2. Subtraction (-)
+            3. Multiplication (*)
+            4. Division (/)
+            5. Modulus (%)
+
+    2. Assignment operators
+
+            1. Assignment (=)
+            2. Addition assignment (+=)
+            3. subtraction assignment (-=)
+            4. multiplication assignment (*=)
+            5. division assignment (/=)
+            6. modulus assignment (%=)
+            7. exponentiation assignment (**=)
+
+    3. Comparison operators
+
+            1. Equal to (==)
+            2. Not equal to (!=)
+            3. Strict equal to (===)
+            4. Strict not equal to (!==)
+            5. Greater than (>)
+            6. Less than (<)
+            7. Greater than or equal to (>=)
+            8. Less than or equal to (<=)
+
+    4. Logical operators
+    
+            1. Logical AND (&&)
+            2. Logical OR (||)
+            3. Logical NOT (!)
+
+    5. Bitwise operators
+
+            1. Bitwise AND (&)
+            2. Bitwise OR (|)
+            3. Bitwise XOR (^)
+
+    6. String operators
+
+            1. Concatenation (+)
+            2. Concatenation assignment (+=)
+            3. Template literals (``)
+            4. String interpolation (${expression})
+            5. String length (.length)
+            
+    7. Conditional (ternary) operator
+            1. condition ? expression1 : expression2
+            2. if condition 

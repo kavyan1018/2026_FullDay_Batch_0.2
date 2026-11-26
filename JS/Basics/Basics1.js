@@ -27,6 +27,3 @@ console.debug("Debug details !!")
 
 document.write("Hello World!!")
 
-// keywords
-
-// op
