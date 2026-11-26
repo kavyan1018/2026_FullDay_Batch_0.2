@@ -12,9 +12,16 @@ console.log("Hello World !!!")
 
 // console -> dev tool pro by web brw  -> test, debhg, moniter js code without affecting the webpage
 /*
-        -> 
+        ->  info
+        -> warn 
+        -> error
+        -> debug
 */  
 
+console.info("Info Message !!!")
+console.warn("CareFul!!")
+console.error("Something broke")
+console.debug("Debug details !!")
 
 // Browser print
 
