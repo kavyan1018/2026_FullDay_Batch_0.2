@@ -1,0 +1,43 @@
+if - else
+
+    if(condition) {
+        // code to be executed if condition is true
+    } else {
+        // code to be executed if condition is false
+    }
+
+
+elsif
+
+    if(condition) {
+        // code to be executed if condition is true
+    } else if(condition2) {
+        // code to be executed if condition is false
+    } else {
+        // code to be executed if both conditions are false
+    }
+
+
+
+nested 
+
+    if(condition) {
+        if(condition2) {
+            // code to be executed if both conditions are true
+        } else {
+            // code to be executed if condition is true and condition2 is false
+        }
+    } else {
+        // code to be executed if condition is false
+    }
+
+
+
+ladder
+
+    if(condition) {
+        // code to be executed if condition is true
+    } 
+    if(condition2) {
+        // code to be executed if condition is false and condition2 is true
+    }
