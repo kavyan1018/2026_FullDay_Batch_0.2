@@ -1,0 +1,14 @@
+switch(choice){
+
+    case 1:
+        console.log("YZX");
+        break;
+
+    case 2:
+        console.log("YZX");
+        break;
+
+    default:
+        console.log("YZX");
+        break;
+}
