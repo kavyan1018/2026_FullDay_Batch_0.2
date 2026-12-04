@@ -1,0 +1,36 @@
+loops -> it is use to execute a block of code repeatedly until a certain condition is met. 
+
+types of loops in javascript are:
+
+1. for loop
+
+        // start        // end         
+    for(initialization; condition; increment/decrement){
+        //code block to be executed
+    }
+
+
+2. while loop
+
+    let i = initialization;  // 1st way
+
+    initialization;  // 2nd way
+    while(condition){
+        //code block to be executed
+        i++;  // increment/decrement
+    }
+
+
+3. do while loop
+
+    let i = initialization;  // 1st way
+
+    initialization;  // 2nd way
+    do{
+        //code block to be executed
+        i++;  // increment/decrement
+    }while(condition);      // condition is checked after the code block is executed
+
+
+4. for...in loop
+5. for...of loop
