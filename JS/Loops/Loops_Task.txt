@@ -12,7 +12,7 @@
 	not prime -> 4 6 9...
                                                       
 11. Find factorial of a number. ex. 5-> 5*4*3*2*1=120 
-a
+12. Find LCM of two number. (10 , 12 --> lcm = 60)
 13. Find gcd of two number. ( 4 , 5 --> gdc = 1    5 , 10 --> gcd=5)
 14. Check number is palindrom or not.
 
