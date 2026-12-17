@@ -1,0 +1,39 @@
+string -> data type used to store and manipulate text. 
+manipulate means -> to change.
+
+
+string -> 
+        ""  -> double quotes
+        ''  -> single quotes
+        ``  -> backticks
+
+        let str1 = "Hello, World!";
+        let str2 = 'JavaScript is fun!';
+        let str3 = `Template literals allow for multi-line strings and string interpolation.`;
+
+
+index -> def -> 0
+
+
+inbuilt string methods ->  
+
+1. length 
+2. toUpperCase()
+3. toLowerCase()
+4. charAt()
+5. includes()
+6. startsWith()
+7. endsWith()
+8. slice()
+9. substring()
+10. replace()
+11. trim()
+12. split()
+13. concat()
+14. repeat()
+15. padStart()
+16. padEnd()
+17. indexOf()
+18. lastIndexOf()
+19. search()
+20. match()
