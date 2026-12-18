@@ -1,0 +1,24 @@
+JavaScript String Methods – Practice Tasks
+1. Take a string from the user and display its length, uppercase and lowercase versions.
+
+2. Take a string and display its first, last and middle characters.
+
+3. Take a sentence and a word from the user. Check whether the sentence contains that word.
+
+4. Check whether a string starts with "Hello" and ends with "World".
+
+5. Extract "JavaScript" from the string "I am learning JavaScript Programming" using slice() and substring().
+
+6. Replace all occurrences of "Java" with "Python" in a given sentence.
+
+7. Remove extra spaces from the beginning and end of a string and display its original and updated length.
+
+8. Take a sentence from the user and count the total number of words using split().
+
+9. Take the first name and last name from the user and combine them using concat().
+
+10. Take a mobile number from the user and hide its first six digits.
+- Input: 9876543210
+- Output: ******3210
+- Use slice() and padStart().
+11. Take a string and a character from the user. Find the first and last occurrence of that character using indexOf() and lastIndexOf().
